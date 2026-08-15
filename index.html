@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Student Portal</title>
+    </head>
+
+    <body>
+        <!-- Semantic Header Section -->
+         <header>
+            <h1>This is a demo student portal page</h1>
+         </header>
+
+         <nav>
+            <a href="#home">Home</a>
+            <a href="#register">Register</a>
+            <a href="#media">Media</a>
+         </nav>
+
+         <!-- Semantic Main Section -->
+        <main>
+                <section id="home">
+                    <h1>Welcome to the Student Portal</h1>
+                    <p>This is the main page of the student portal where you can access various resources and information.</p>
+                </section>
+
+                <section id="register">
+                    <h1>Registration Form</h1>
+                    <form>
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" minlength="3" maxlength="100" required><br><br>
+
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required><br><br>
+
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" minlength="8" maxlength="100" name="password" required><br><br>
+
+                        <label for="dob">Date of Birth:</label>
+                        <input type="date" id="dob" name="dob" required><br><br>
+
+                        <label for="phone">Phone:</label>
+                        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}"><br><br>
+
+                        <fieldset>
+                            <legend>Gender</legend>
+                            <input type="radio" id="male" name="gender" value="male">
+                            <label for="male">Male</label>
+                            <input type="radio" id="female" name="gender" value="female">
+                            <label for="female">Female</label>
+                        </fieldset>
+
+                        <label>Choose Course</label>
+                        <select id="course" name="course" required>
+                            <option value="cs">Computer Science</option>
+                            <option value="it">Information Technology</option>
+                            <option value="ec">Electronics and Communication</option>
+                        </select><br><br>
+
+                        <button type="submit">Submit</button>
+                    </form>
+                </section>
+
+                <section id="media">
+                    <h1>Media Section</h1>
+                    <p>This section can contain media content such as images, videos, or other resources relevant to students.</p>
+                    <video controls>
+                        <source src="./Practical1/videos/sample.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <br><br/>
+                    <audio controls>
+                        <source src="./Practical1/audio/sample.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+
+                    </audio>
+                </section>
+        </main>
+
+    </body>
+</html>
